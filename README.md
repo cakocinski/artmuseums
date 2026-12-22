@@ -5,7 +5,7 @@ A personal web app for keeping track of the art you look at. Entries and photos 
 ## 1. Put it on GitHub
 1. Unzip the download on a computer.
 2. On github.com create a new repository named `sketchbook`. On a free plan it must be **Public** for Pages. Only the app's code is public, never your entries or photos.
-3. Choose **uploading an existing file**, drag in everything inside the unzipped `sketchbook` folder (including the `vendor`, `fonts` and `icons` folders), then **Commit changes**.
+3. Choose **uploading an existing file**, drag in everything inside the unzipped `sketchbook` folder (including the `vendor` and `icons` folders), then **Commit changes**.
 4. Settings > Pages > Source: **Deploy from a branch**, branch `main`, folder `/ (root)`, Save.
 5. After a few minutes it is live at `https://YOUR-USERNAME.github.io/sketchbook/`.
 
@@ -30,4 +30,4 @@ Sign-in lasts about an hour. When it lapses, saved works wait and the app shows 
 - Deleting a work, or replacing its photo, does not remove anything from Google Photos.
 - Card reading is English only and makes mistakes. Check what it fills in.
 - Google sign-in uses its simplest browser method, which Google now calls legacy. If Google retires it, sign-in will need updating.
-- After changing any file, change `sketchbook-v1` in `sw.js` to `v2` (and so on), then open the app twice to pick up the change.
+- After changing any file, raise the number in `sketchbook-v3` in `sw.js` by one, then open the app twice to pick up the change.

@@ -1,0 +1,49 @@
+@font-face{font-family:Caveat;font-weight:600;src:url(fonts/caveat-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Caveat;font-weight:700;src:url(fonts/caveat-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Lora;font-weight:400;src:url(fonts/lora-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Lora;font-weight:400;font-style:italic;src:url(fonts/lora-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:Lora;font-weight:600;src:url(fonts/lora-latin-600-normal.woff2) format("woff2")}
+*{box-sizing:border-box}
+body{margin:0;background:#F4EEDF;color:#2E2A24;font-family:Lora,serif;-webkit-text-size-adjust:100%}
+main{max-width:520px;min-height:100dvh;margin:0 auto;display:flex;flex-direction:column;gap:16px;
+  padding:calc(env(safe-area-inset-top) + 20px) 24px calc(env(safe-area-inset-bottom) + 24px)}
+h1,h2,h3{font-family:Caveat,cursive;margin:0;line-height:1.05}
+h1{font-size:44px}h2{font-size:30px}h3{font-size:26px}
+a{color:#2F4F6F}
+.sub{font-style:italic;color:#5E564A;margin:0}
+.small{font-size:13px;color:#5E564A;margin:0}
+.back{align-self:flex-start;display:flex;align-items:center;min-height:44px;font-size:15px}
+.card{display:flex;flex-direction:column;gap:4px;padding:16px 18px;background:#FFFCF4;border:1.5px solid #8C8069;
+  border-radius:4px 12px 6px 10px;text-align:left;color:inherit;font:inherit;text-decoration:none;width:100%}
+.card:first-of-type{border:2px solid #2E2A24;box-shadow:4px 5px 0 #D8CCB0}
+.card .name{font-family:Caveat,cursive;font-weight:700;font-size:28px;line-height:1.1}
+.tile{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 20px;background:#FFFCF4;border:2px solid #2E2A24;
+  border-radius:14px 6px 16px 8px;box-shadow:4px 5px 0 #D8CCB0;text-decoration:none;color:#2E2A24;transform:rotate(-1deg)}
+.tile+.tile{transform:rotate(1deg);border-radius:6px 16px 8px 14px}
+.tile .name{font-family:Caveat,cursive;font-size:36px;font-weight:700;line-height:1}
+.rule{border-top:2px dashed #B9AB8C;padding-top:14px;display:flex;flex-direction:column;gap:8px}
+.bottom{margin-top:auto}
+.center{align-items:center}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.pill{min-height:44px;padding:0 18px;display:inline-flex;align-items:center;background:transparent;border:1.5px solid #2E2A24;border-radius:22px;
+  font:15px Lora,serif;color:#2E2A24;text-decoration:none}
+label{display:flex;flex-direction:column;gap:2px;font-size:13px}
+input,textarea{width:100%;font:17px Lora,serif;color:#2E2A24;background:transparent;border:0;border-bottom:1.5px solid #2E2A24;border-radius:0;height:44px}
+textarea{height:112px;background:#FFFCF4;border:1.5px solid #8C8069;border-radius:6px;padding:8px 12px;line-height:28px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.photo{position:relative;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;overflow:hidden;
+  background:#FFFCF4;border:2px dashed #A8452B;border-radius:10px;font-family:Caveat,cursive;font-size:23px;text-align:center;cursor:pointer}
+.photo+.photo{border-color:#2F4F6F}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo input{position:absolute;inset:0;opacity:0;height:100%;cursor:pointer}
+.status{font-style:italic;font-size:13px;color:#8A3822;margin:0;min-height:18px}
+.btn{display:flex;justify-content:center;align-items:center;min-height:52px;width:100%;background:#2F4F6F;color:#FFFCF4;border:0;
+  border-radius:12px 6px 12px 6px;font:600 16px Lora,serif;text-decoration:none;cursor:pointer;padding:0 16px}
+.btn.plain{background:transparent;color:#8A3822;border:1.5px solid #8A3822}
+.banner{padding:12px 14px;background:#FFFCF4;border:1.5px dashed #A8452B;border-radius:8px;font-size:14px;display:flex;flex-direction:column;gap:8px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.thumb{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:inherit;font-size:12px;overflow-wrap:anywhere}
+.thumb img,.thumb .noimg{width:100%;aspect-ratio:1;object-fit:cover;border:1.5px solid #8C8069;border-radius:6px;background:#FFFCF4}
+pre{white-space:pre-wrap;font:13px Lora,serif;margin:6px 0 0}
+code{overflow-wrap:anywhere;user-select:all}
+.photo+.photo img{object-fit:contain;background:#FFFCF4}

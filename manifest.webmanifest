@@ -1,0 +1,2 @@
+{"name":"My art sketchbook","short_name":"Sketchbook","start_url":"./","scope":"./","display":"standalone","background_color":"#F4EEDF","theme_color":"#F4EEDF",
+"icons":[{"src":"icons/icon-180.png","sizes":"180x180","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"}]}
